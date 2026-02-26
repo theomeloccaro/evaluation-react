@@ -1,0 +1,195 @@
+fieldset {
+  margin-bottom: 12px;
+}
+
+.admin-conference{
+  max-width:1000px;
+  margin:24px auto;
+  background:#fff;
+  padding:20px 24px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(12,24,40,0.06);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.admin-conference h1{
+  margin:0 0 12px 0;
+  font-size:1.4rem;
+  color:#0f172a;
+}
+
+.admin-header-actions{
+  margin-bottom:12px;
+}
+
+.toggle-form-button{
+  padding:10px 16px;
+  background:linear-gradient(90deg,#0ea5a4,#0369a1);
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:700;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:0.95rem;
+  line-height:1;
+  text-shadow:0 1px 0 rgba(0,0,0,0.08);
+  z-index:1;
+}
+
+.admin-conference form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.admin-conference label{
+  display:block;
+  font-weight:600;
+  font-size:0.9rem;
+  margin-bottom:6px;
+  color:#0f172a;
+}
+
+.admin-conference .sr-only{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0, 0, 0, 0);
+  white-space:nowrap;
+  border:0;
+}
+
+.admin-conference input[type="text"],
+.admin-conference input[type="date"],
+.admin-conference textarea,
+.admin-conference input{
+  width:100%;
+  padding:10px 12px;
+  border:1px solid #e6e9ee;
+  border-radius:8px;
+  background:#fbfdff;
+  color:#0b1220;
+  box-sizing:border-box;
+}
+
+.admin-conference textarea{
+  min-height:100px;
+  resize:vertical;
+}
+
+.admin-conference fieldset{
+  border:1px solid #eef2f6;
+  padding:12px;
+  border-radius:8px;
+  background:#fcfdfe;
+}
+
+.admin-conference .fieldset-title{
+  margin: 8px 0 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.admin-conference fieldset > div{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  margin-bottom:8px;
+}
+
+.admin-conference fieldset input{
+  flex:1 1 auto;
+}
+
+
+
+.admin-conference .cancel-button{
+  margin-left:8px;
+  padding:10px 16px;
+  background:#ffffff;
+  border:1px solid #e6e9ee;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.admin-conference button[type="button"]:not(.admin-action-btn){
+  padding:6px 10px;
+  background:#ffffff;
+  border:1px solid #e6e9ee;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.admin-conference .small-action{
+  font-size:0.85rem;
+  color:#0b1220;
+}
+
+.color-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.color-preview{
+  width:34px;
+  height:26px;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.06);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,0.2);
+}
+
+.admin-backoffice-list{
+  margin-top:8px;
+}
+
+.admin-table-wrapper{
+  overflow-x:auto;
+  border:1px solid #eef2f6;
+  border-radius:8px;
+  background:#ffffff;
+}
+
+.admin-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:620px;
+}
+
+.admin-table th,
+.admin-table td{
+  text-align:left;
+  padding:12px;
+  border-bottom:1px solid #eef2f6;
+  color:#0f172a;
+}
+
+.admin-table th{
+  background:#f8fafc;
+  font-weight:700;
+  font-size:0.92rem;
+}
+
+.empty-list{
+  margin:12px;
+  color:#475569;
+}
+
+
+@media (min-width:720px){
+  .admin-conference form{
+    gap:16px;
+  }
+  .admin-conference .two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+}

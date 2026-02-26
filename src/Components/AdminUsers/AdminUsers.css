@@ -1,0 +1,96 @@
+.admin-users{
+  max-width:1000px;
+  margin:24px auto;
+  background:#fff;
+  padding:20px 24px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(12,24,40,0.06);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.admin-users h1{
+  margin:0 0 12px 0;
+  font-size:1.4rem;
+  color:#0f172a;
+}
+
+.admin-users h2{
+  margin:0 0 10px 0;
+  font-size:1.2rem;
+  color:#0f172a;
+}
+
+.admin-users form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.admin-users label{
+  display:block;
+  font-weight:600;
+  font-size:0.9rem;
+  margin-bottom:6px;
+  width:auto;
+}
+
+.admin-switch-row label{
+  margin:0;
+}
+
+.form-actions{
+  display:flex;
+  gap:8px;
+}
+
+
+.success-message{
+  color:green;
+}
+
+.error-message,
+.list-error{
+  color:#b91c1c;
+}
+
+.admin-backoffice-list{
+  margin-top:8px;
+}
+
+.admin-table-wrapper{
+  overflow-x:auto;
+  border:1px solid #eef2f6;
+  border-radius:8px;
+  background:#ffffff;
+}
+
+.admin-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:620px;
+}
+
+.admin-table th,
+.admin-table td{
+  text-align:left;
+  padding:12px;
+  border-bottom:1px solid #eef2f6;
+  color:#0f172a;
+}
+
+.admin-table th{
+  background:#f8fafc;
+  font-weight:700;
+  font-size:0.92rem;
+}
+
+.actions-cell{
+  display:flex;
+  gap:8px;
+}
+
+
+.empty-list{
+  margin:12px;
+  color:#475569;
+}
